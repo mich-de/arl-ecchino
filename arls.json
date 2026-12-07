@@ -1,26 +1,5 @@
 [
   {
-    "arl": "3348ab0cea9d71f4f02029fa8fe2821fc01fd52a61f5d6ce408d163088411f94722fca6337ccd0bec2fb4e2654b9e742e5be42c9dc913652bf7232a9e48556286c8c27a7163d2a7689c5e7c5b5aa119809128cb3eae3456b4f0c96395bbcbe5c",
-    "email": "federico.greco571@gmail.com",
-    "password": "Dzkrln7v2bba!A1",
-    "username": "federicogreco571cx",
-    "created": "2026-11-07T12:36:06.089Z"
-  },
-  {
-    "arl": "27ced816d974d571d3a4ca9288ddc7a5a2212472cb94f60c013be3436df69eba62fa979a18a0b139e885bb02af6df482633aa66058b363e1573febb8cae52eabcae2b34cbb99181d5d59c296585a92b56bd8ddd79a3d9cfe04dfd389c186a75f",
-    "email": "alessio.greco189@gmail.com",
-    "password": "Dzx8i2y1cstu!A1",
-    "username": "alessiogreco189pj",
-    "created": "2026-11-07T12:36:06.089Z"
-  },
-  {
-    "arl": "2e1b786d203ed983fa7e4bfd3eb9ca71c04e2738dbf54b2d50a3837b47f819607835e41ce84d33b6827cb9c9c3e31043a16720909b71415ef52abd5c8ca8620c8990618d15865a3518e2191eb6a8b6a67ce49b668ab002539686f31bb7a6113b",
-    "email": "alessio.clark650@gmail.com",
-    "password": "Dzlmbscjurxw!A1",
-    "username": "alessioclark6508x",
-    "created": "2026-11-07T12:36:06.089Z"
-  },
-  {
     "arl": "39b530a9799dc7e4458174dae4d19af8d8f5960a70234aef27b48fbb4335baa08672482ddec4dbea37b9601ea30248cb624c1e3be6479632f0984eff827d958aaa9f9eff47f44f99b23c3202ecb2c72055d318479b66e771ba0295de27f6363e",
     "email": "simone.bruno266@gmail.com",
     "password": "Dzm4yh3i3w6l!A1",
@@ -607,5 +586,26 @@
     "password": "Dz9frgwac76k!A1",
     "username": "gabrieleconti1905h",
     "created": "2026-12-06T15:20:52.769Z"
+  },
+  {
+    "arl": "86289bd78250d37ff1099fecb7dcf4d6ff22f4264f6640ff8e09c6b7a58d63b46825ac548c56987b3c7ff433cc2f4690d89ae357ed186f0c42cdd54a81b6f7a9f455ee9e55c292b23851d8f8d1275a886658c6b2bd43290d24cb646719d1be40",
+    "email": "alessio.brown172@gmail.com",
+    "password": "Dz4tw0i55g84!A1",
+    "username": "alessiobrown172rv",
+    "created": "2026-12-07T18:40:42.140Z"
+  },
+  {
+    "arl": "872c4451b04d149625f9e5c3e8b5a6f0c252931b1812f932f3dfb28ec6262415771e4664399b029ea65da02ec8c3c532ab6d11fb96d13c5bb75a57908cad9822271cd58ac11e3d4540280a9e6368576f88c73b81c27779f1a04844e8e78d0aff",
+    "email": "matteo.marino267@gmail.com",
+    "password": "Dz6htj5ykb2f!A1",
+    "username": "matteomarino26784",
+    "created": "2026-12-07T18:40:42.140Z"
+  },
+  {
+    "arl": "939cd398e2a49a3a68688c37546297c15c89e6ad69d91f22d333f6314d9c42d1eb94bd7115548279293910f472cc23204ab9bed7ddf5583cc35eb827ab0c947d1e762cf4001241b7f0bd50ed5d4d59bf18cd629b10f4b6f917dfb5ac0d015f23",
+    "email": "chris.marino201@gmail.com",
+    "password": "Dzwl8s44kmcp!A1",
+    "username": "chrismarino2018r",
+    "created": "2026-12-07T18:40:42.140Z"
   }
 ]
