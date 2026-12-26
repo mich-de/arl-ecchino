@@ -1,93 +1,93 @@
-[2026-12-25T13:12:38.449Z] === Test Telegram ===
-[2026-12-25T13:12:38.453Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:38.810Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:38.810Z] Telegram invio HTML (38 char)...
-[2026-12-25T13:12:39.191Z] Telegram response: {"ok":true,"result":{"message_id":920,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204359,"text":"🔧 arl-ecchino workflow avviato","entities":[{"offset":3,"length":11,"type":"bold"}]}}
-[2026-12-25T13:12:39.192Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:39.192Z] === Fine test ===
-[2026-12-25T13:12:39.192Z] ARL esistenti: 90, validi dopo prune (<30g): 87
-[2026-12-25T13:12:39.192Z]   -> generazione ARL: luca.ricci177@gmail.com (user: lucaricci177oi)
-[2026-12-25T13:12:39.192Z]   -> step 1 (getUserData)...
-[2026-12-25T13:12:39.458Z]   -> USER_TOKEN ottenuto
-[2026-12-25T13:12:39.458Z]   -> step 2 (user.create)...
-[2026-12-25T13:12:39.769Z]   -> ARL ottenuto: 7df94adc2d9da4126ac7...
-[2026-12-25T13:12:39.769Z] [1/3] ✓ ARL: 7df94adc2d9da4126ac7...
-[2026-12-25T13:12:41.771Z]   -> generazione ARL: gabriele.greco886@gmail.com (user: gabrielegreco886wf)
-[2026-12-25T13:12:41.771Z]   -> step 1 (getUserData)...
-[2026-12-25T13:12:41.936Z]   -> USER_TOKEN ottenuto
-[2026-12-25T13:12:41.936Z]   -> step 2 (user.create)...
-[2026-12-25T13:12:42.228Z]   -> ARL ottenuto: ae09de69ccb02fe58844...
-[2026-12-25T13:12:42.228Z] [2/3] ✓ ARL: ae09de69ccb02fe58844...
-[2026-12-25T13:12:44.229Z]   -> generazione ARL: davide.brown237@gmail.com (user: davidebrown237gs)
-[2026-12-25T13:12:44.229Z]   -> step 1 (getUserData)...
-[2026-12-25T13:12:44.357Z]   -> USER_TOKEN ottenuto
-[2026-12-25T13:12:44.357Z]   -> step 2 (user.create)...
-[2026-12-25T13:12:44.756Z]   -> ARL ottenuto: 71bdb8f25dd708860360...
-[2026-12-25T13:12:44.756Z] [3/3] ✓ ARL: 71bdb8f25dd708860360...
-[2026-12-25T13:12:44.756Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:45.031Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:45.031Z] Telegram invio HTML (44 char)...
-[2026-12-25T13:12:45.339Z] Telegram response: {"ok":true,"result":{"message_id":921,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204365,"text":"🎉 D33Z3R — 3 nuovi ARL\n📅 2026-12-25","entities":[{"offset":3,"length":20,"type":"bold"}]}}
-[2026-12-25T13:12:45.339Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:45.339Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:45.430Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:45.430Z] Telegram invio HTML (14 char)...
-[2026-12-25T13:12:45.562Z] Telegram response: {"ok":true,"result":{"message_id":922,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204365,"text":"— 1/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
-[2026-12-25T13:12:45.562Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:45.562Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:45.654Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:45.654Z] Telegram invio HTML (46 char)...
-[2026-12-25T13:12:45.788Z] Telegram response: {"ok":true,"result":{"message_id":923,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204365,"text":"📧 Email:\nluca.ricci177@gmail.com","entities":[{"offset":10,"length":23,"type":"code"}]}}
-[2026-12-25T13:12:45.788Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:45.788Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:45.881Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:45.881Z] Telegram invio HTML (41 char)...
-[2026-12-25T13:12:46.007Z] Telegram response: {"ok":true,"result":{"message_id":924,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204365,"text":"🔑 Password:\nDzav4wteo1lt!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
-[2026-12-25T13:12:46.007Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:46.007Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:46.100Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:46.100Z] Telegram invio HTML (213 char)...
-[2026-12-25T13:12:46.222Z] Telegram response: {"ok":true,"result":{"message_id":925,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204366,"text":"🎫 ARL:\n7df94adc2d9da4126ac7c086f2d6daf55ca84934e4a4ceab7f38998960c3dfc8850d8872910430cd8dcadbc5190d8635f617c45f7b275187490d89d780139f743d3ac174bd4779a4eabf2cc038320b3c1250d1fd811ee0cfe846ee638150d725","entities":[{"offset":8,"length":192,"type":"code"}]}}
-[2026-12-25T13:12:46.222Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:46.722Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:46.814Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:46.814Z] Telegram invio HTML (14 char)...
-[2026-12-25T13:12:47.028Z] Telegram response: {"ok":true,"result":{"message_id":926,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204366,"text":"— 2/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
-[2026-12-25T13:12:47.028Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:47.028Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:47.119Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:47.119Z] Telegram invio HTML (50 char)...
-[2026-12-25T13:12:47.250Z] Telegram response: {"ok":true,"result":{"message_id":927,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204367,"text":"📧 Email:\ngabriele.greco886@gmail.com","entities":[{"offset":10,"length":27,"type":"code"}]}}
-[2026-12-25T13:12:47.250Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:47.250Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:47.341Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:47.341Z] Telegram invio HTML (41 char)...
-[2026-12-25T13:12:47.462Z] Telegram response: {"ok":true,"result":{"message_id":928,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204367,"text":"🔑 Password:\nDzg8qhituufm!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
-[2026-12-25T13:12:47.462Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:47.462Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:47.555Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:47.555Z] Telegram invio HTML (213 char)...
-[2026-12-25T13:12:47.691Z] Telegram response: {"ok":true,"result":{"message_id":929,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204367,"text":"🎫 ARL:\nae09de69ccb02fe58844189763b0e515e563aca39e792eefd6845cc0070943bc955026a091076a2fab03569c67d876d21347752bbb2de0eb90dbfb701cba4bca2f783dace51a0f56c1c0f3ead609a66b532661de439b7d95d5bcdac7b6d87ad2","entities":[{"offset":8,"length":192,"type":"code"}]}}
-[2026-12-25T13:12:47.691Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:48.192Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:48.282Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:48.282Z] Telegram invio HTML (14 char)...
-[2026-12-25T13:12:48.400Z] Telegram response: {"ok":true,"result":{"message_id":930,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204368,"text":"— 3/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
-[2026-12-25T13:12:48.400Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:48.400Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:48.496Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:48.496Z] Telegram invio HTML (48 char)...
-[2026-12-25T13:12:48.621Z] Telegram response: {"ok":true,"result":{"message_id":931,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204368,"text":"📧 Email:\ndavide.brown237@gmail.com","entities":[{"offset":10,"length":25,"type":"code"}]}}
-[2026-12-25T13:12:48.621Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:48.621Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:48.711Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:48.711Z] Telegram invio HTML (41 char)...
-[2026-12-25T13:12:48.832Z] Telegram response: {"ok":true,"result":{"message_id":932,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204368,"text":"🔑 Password:\nDz9s7xsi7z6q!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
-[2026-12-25T13:12:48.832Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:48.832Z] Telegram config: token=8699783544..., chatId=99016038
-[2026-12-25T13:12:48.925Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
-[2026-12-25T13:12:48.925Z] Telegram invio HTML (213 char)...
-[2026-12-25T13:12:49.075Z] Telegram response: {"ok":true,"result":{"message_id":933,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798204368,"text":"🎫 ARL:\n71bdb8f25dd7088603600cf119c2c457e9dc9edbec53f78197d0a62caa97bfa4641d2a037364fedb185de717944b8a32e0db7f5b2671f0d287129439c3aa9d043933d2189f198d21ec0c3781df98a8fb692b252964b8b0542f1e6a8e3730164a","entities":[{"offset":8,"length":192,"type":"code"}]}}
-[2026-12-25T13:12:49.075Z] Telegram inviato OK (HTML)
-[2026-12-25T13:12:49.575Z] Salvati 90 ARL in arls.json (nuovi oggi: 3)
-[2026-12-25T13:12:49.575Z] Aggiornato arl.txt con l'ARL piu recente
+[2026-12-26T12:34:24.672Z] === Test Telegram ===
+[2026-12-26T12:34:24.676Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:25.180Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:25.180Z] Telegram invio HTML (38 char)...
+[2026-12-26T12:34:25.721Z] Telegram response: {"ok":true,"result":{"message_id":934,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288465,"text":"🔧 arl-ecchino workflow avviato","entities":[{"offset":3,"length":11,"type":"bold"}]}}
+[2026-12-26T12:34:25.721Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:25.721Z] === Fine test ===
+[2026-12-26T12:34:25.722Z] ARL esistenti: 90, validi dopo prune (<30g): 87
+[2026-12-26T12:34:25.722Z]   -> generazione ARL: andrea.greco225@gmail.com (user: andreagreco22573)
+[2026-12-26T12:34:25.723Z]   -> step 1 (getUserData)...
+[2026-12-26T12:34:26.066Z]   -> USER_TOKEN ottenuto
+[2026-12-26T12:34:26.067Z]   -> step 2 (user.create)...
+[2026-12-26T12:34:26.514Z]   -> ARL ottenuto: 5ecacd1f618daa8ddf2a...
+[2026-12-26T12:34:26.514Z] [1/3] ✓ ARL: 5ecacd1f618daa8ddf2a...
+[2026-12-26T12:34:28.516Z]   -> generazione ARL: robert.bruno648@gmail.com (user: robertbruno64895)
+[2026-12-26T12:34:28.516Z]   -> step 1 (getUserData)...
+[2026-12-26T12:34:28.725Z]   -> USER_TOKEN ottenuto
+[2026-12-26T12:34:28.725Z]   -> step 2 (user.create)...
+[2026-12-26T12:34:29.154Z]   -> ARL ottenuto: 37d0bec0a5e130dc3596...
+[2026-12-26T12:34:29.154Z] [2/3] ✓ ARL: 37d0bec0a5e130dc3596...
+[2026-12-26T12:34:31.155Z]   -> generazione ARL: sam.bruno128@gmail.com (user: sambruno128f6)
+[2026-12-26T12:34:31.155Z]   -> step 1 (getUserData)...
+[2026-12-26T12:34:31.348Z]   -> USER_TOKEN ottenuto
+[2026-12-26T12:34:31.348Z]   -> step 2 (user.create)...
+[2026-12-26T12:34:31.653Z]   -> ARL ottenuto: fd966f090333bc5640d9...
+[2026-12-26T12:34:31.653Z] [3/3] ✓ ARL: fd966f090333bc5640d9...
+[2026-12-26T12:34:31.653Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:32.018Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:32.018Z] Telegram invio HTML (44 char)...
+[2026-12-26T12:34:32.471Z] Telegram response: {"ok":true,"result":{"message_id":935,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288472,"text":"🎉 D33Z3R — 3 nuovi ARL\n📅 2026-12-26","entities":[{"offset":3,"length":20,"type":"bold"}]}}
+[2026-12-26T12:34:32.471Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:32.471Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:32.593Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:32.593Z] Telegram invio HTML (14 char)...
+[2026-12-26T12:34:32.780Z] Telegram response: {"ok":true,"result":{"message_id":936,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288472,"text":"— 1/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
+[2026-12-26T12:34:32.780Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:32.780Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:32.902Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:32.902Z] Telegram invio HTML (48 char)...
+[2026-12-26T12:34:33.134Z] Telegram response: {"ok":true,"result":{"message_id":937,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288473,"text":"📧 Email:\nandrea.greco225@gmail.com","entities":[{"offset":10,"length":25,"type":"code"}]}}
+[2026-12-26T12:34:33.134Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:33.135Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:33.256Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:33.256Z] Telegram invio HTML (41 char)...
+[2026-12-26T12:34:33.435Z] Telegram response: {"ok":true,"result":{"message_id":938,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288473,"text":"🔑 Password:\nDzeqa9t4h0wk!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
+[2026-12-26T12:34:33.435Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:33.435Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:33.557Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:33.557Z] Telegram invio HTML (213 char)...
+[2026-12-26T12:34:33.815Z] Telegram response: {"ok":true,"result":{"message_id":939,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288473,"text":"🎫 ARL:\n5ecacd1f618daa8ddf2ac82d4f04a1f7dd4e20b9fe89d2eb28596e11c8164f83a8aabac3ed80cde0a1f4ef3d903a9351079f86679abf436de545b7a1bdc43719e3a46898189a76c954dc35795ea9b3be4dba21f6468c24a7c46e7bd00e9ee7c9","entities":[{"offset":8,"length":192,"type":"code"}]}}
+[2026-12-26T12:34:33.815Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:34.315Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:34.437Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:34.437Z] Telegram invio HTML (14 char)...
+[2026-12-26T12:34:34.661Z] Telegram response: {"ok":true,"result":{"message_id":940,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288474,"text":"— 2/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
+[2026-12-26T12:34:34.661Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:34.661Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:34.783Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:34.783Z] Telegram invio HTML (48 char)...
+[2026-12-26T12:34:34.949Z] Telegram response: {"ok":true,"result":{"message_id":941,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288474,"text":"📧 Email:\nrobert.bruno648@gmail.com","entities":[{"offset":10,"length":25,"type":"code"}]}}
+[2026-12-26T12:34:34.949Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:34.949Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:35.069Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:35.069Z] Telegram invio HTML (41 char)...
+[2026-12-26T12:34:35.244Z] Telegram response: {"ok":true,"result":{"message_id":942,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288475,"text":"🔑 Password:\nDzrkpan78jrd!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
+[2026-12-26T12:34:35.244Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:35.244Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:35.365Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:35.365Z] Telegram invio HTML (213 char)...
+[2026-12-26T12:34:35.530Z] Telegram response: {"ok":true,"result":{"message_id":943,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288475,"text":"🎫 ARL:\n37d0bec0a5e130dc359646593867cf4c6835529ce27a3408c70dc11225bbca673322f9bd4736cef28b541d07beef11ddc8ca06e1ef108791691473d39b03d7f91a75e955b7f7cafd014b83f393ba97eb0dde34e1f657091f6d22a82f87a8891e","entities":[{"offset":8,"length":192,"type":"code"}]}}
+[2026-12-26T12:34:35.530Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:36.031Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:36.151Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:36.152Z] Telegram invio HTML (14 char)...
+[2026-12-26T12:34:36.327Z] Telegram response: {"ok":true,"result":{"message_id":944,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288476,"text":"— 3/3 —","entities":[{"offset":0,"length":7,"type":"bold"}]}}
+[2026-12-26T12:34:36.327Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:36.327Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:36.448Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:36.448Z] Telegram invio HTML (45 char)...
+[2026-12-26T12:34:36.605Z] Telegram response: {"ok":true,"result":{"message_id":945,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288476,"text":"📧 Email:\nsam.bruno128@gmail.com","entities":[{"offset":10,"length":22,"type":"code"}]}}
+[2026-12-26T12:34:36.605Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:36.605Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:36.726Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:36.726Z] Telegram invio HTML (41 char)...
+[2026-12-26T12:34:36.888Z] Telegram response: {"ok":true,"result":{"message_id":946,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288476,"text":"🔑 Password:\nDzqof0kwc2zs!A1","entities":[{"offset":13,"length":15,"type":"code"}]}}
+[2026-12-26T12:34:36.888Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:36.888Z] Telegram config: token=8699783544..., chatId=99016038
+[2026-12-26T12:34:37.009Z] Bot info: {"ok":true,"result":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot","active_usernames":["arlarlarl_bot"],"can_join_groups":true,"can_read_all_group_messages":false,"supports_inline_queries":false,"needs_inline_query_location":false,"supports_guest_queries":false,"can_connect_to_business":false,"has_main_web_app":false,"has_topics_enabled":false,"has_topic_sidebar":false,"allows_users_to_create_topics":false,"can_manage_bots":false,"supports_join_request_queries":false}}
+[2026-12-26T12:34:37.009Z] Telegram invio HTML (213 char)...
+[2026-12-26T12:34:37.441Z] Telegram response: {"ok":true,"result":{"message_id":947,"from":{"id":8699783544,"is_bot":true,"first_name":"arl-ecchino","username":"arlarlarl_bot"},"chat":{"id":99016038,"first_name":"Mich.De","username":"michde888","type":"private"},"date":1798288477,"text":"🎫 ARL:\nfd966f090333bc5640d9589ade877e60c11de7cc6e9a27edac18aa5a79190c900370f02aaf1415c071eb520570ec6eade0a8c9e1913457bb4b02b8096df04a289fe9c4e80dda000af41ed811661bbd1d5085d6c070208a22847636381fef67e4","entities":[{"offset":8,"length":192,"type":"code"}]}}
+[2026-12-26T12:34:37.441Z] Telegram inviato OK (HTML)
+[2026-12-26T12:34:37.941Z] Salvati 90 ARL in arls.json (nuovi oggi: 3)
+[2026-12-26T12:34:37.941Z] Aggiornato arl.txt con l'ARL piu recente
